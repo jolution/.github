@@ -10,7 +10,7 @@
 
 💖 **Sponsorship & Contributions:** If you would like to support the project, please consider becoming a sponsor or contributor. Your support is greatly appreciated and helps keep the project running smoothly.
 
-🧙 **Employer Disclaimer:** I'd also like to note that I work at [Eviden](https://eviden.com/), a subsidiary of [Atos](https://atos.net/de/deutschland).
+🧙 **Employer Disclaimer:** I'd also like to note that I work at [Atos](https://atos.net/de/deutschland).
 
 ---
 ### Sponsorship
